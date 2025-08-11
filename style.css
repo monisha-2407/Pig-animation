@@ -1,0 +1,94 @@
+.main_div
+{
+    height:500px;
+    width:500px;
+    border: 2px solid black;
+    margin-top: 7%;
+    margin-left: 27%;
+}
+.lear
+{
+    height:100px;
+    width:70px;
+    border-radius: 50%;
+    margin-left: 10px;
+    background: pink;
+    border: 2px solid black;
+}
+.rear
+{
+    height:100px;
+    width:70px;
+    background: pink;
+    border: 2px solid black;
+    border-radius: 50%;
+    margin-left: 70px;
+}
+.ears
+{
+    display: flex;
+    /*justify content:space-evenly*/
+    margin-top: 75px;
+    margin-left: 140px;
+}
+.face
+{
+    height:250px;
+    width:250px;
+    background: pink;
+    border: 2px solid black;
+    margin-top:25px;
+    margin-left: -5px;
+    position: absolute;
+    border-radius: 50%;
+}
+.leye,.reye
+{
+height:55px;
+width:55px;
+background: white;
+border-radius: 50%;
+
+}
+.eye1,.eye2
+{
+    height:27px;
+    width:25px;
+    background: black;
+    border-radius: 50%;
+    margin-left: 29%;
+    margin-top: 30%;
+    
+
+}
+.eyes
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 70px;
+}
+.nose
+{
+    height:45px;
+    width:85px;
+    background: rgb(204, 61, 61);
+    border-radius: 50px;
+    margin-top: 25px;
+    margin-left: 75px;
+    border: 2px solid black;
+}
+.lhole,.rhole
+{
+    height:20px;
+    width:20px;
+    background: black;
+    border-radius: 50%;
+    margin-top: 15%;
+
+}
+.nose{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left:80px ;
+
+}
